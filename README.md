@@ -1,6 +1,6 @@
 # Módulo de Carrinho de Compras (TDD)
 
-Pequeno módulo de software em Python para gerenciamento de carrinho de compras, validação de domínio e aplicação de cupons de desconto, desenvolvido estritamente com **Test-Driven Development (TDD)**.
+Pequeno módulo de software em Python para gerenciamento de carrinho de compras, validação de domínio e aplicação de cupons de desconto, desenvolvido com **Test-Driven Development (TDD)**.
 
 ## Tecnologias e Ferramentas
 
